@@ -1,0 +1,4 @@
+dataset,minutil,HUIs,efim_nodes,dub1_nodes,dub2_nodes,clique_nodes,dub1_cut%,dub2_cut%,clique_cut%,efim_projElems,dub2_projElems,clique_projElems,efim_ms,dub1_ms,dub2_ms,clique_ms,engineBstarOverSu%,meanLooseSu,meanLooseDub1,meanLooseDub2,gapClosedDub1%,gapClosedDub2%,eucp_drops,dub2_only_vs_eucp
+chess_utility_spmf,620000,227,2082,1815,1379,1379,12.8,33.8,33.8,1675962,1656099,1229077,1229,405,571,432,63.8,239647,233894,210111,22.3,32.7,305,586
+chess_utility_spmf,580000,1373,7093,6473,5654,5654,8.7,20.3,20.3,2249896,2197817,1779708,934,252,334,298,71.5,175152,171177,159359,32.1,42.6,299,1164
+chess_utility_spmf,540000,6186,23664,22294,20730,20730,5.8,12.4,12.4,2984065,2879511,2505903,1105,360,732,943,74.6,145170,142422,136247,36.4,46.9,247,2395

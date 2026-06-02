@@ -1,0 +1,4 @@
+dataset,minutil,HUIs,efim_nodes,dub1_nodes,dub2_nodes,clique_nodes,dub1_cut%,dub2_cut%,clique_cut%,efim_projElems,dub2_projElems,clique_projElems,efim_ms,dub1_ms,dub2_ms,clique_ms,engineBstarOverSu%,meanLooseSu,meanLooseDub1,meanLooseDub2,gapClosedDub1%,gapClosedDub2%,eucp_drops,dub2_only_vs_eucp
+mushroom_utility_SPMF,420000,2166,3578,3508,3466,3466,2.0,3.1,3.1,198959,197961,23952,300,140,165,168,60.6,180767,179196,175023,6.0,10.1,601,78
+mushroom_utility_SPMF,380000,4964,7335,7233,7167,7167,1.4,2.3,2.3,255156,253572,35077,226,137,150,97,58.6,176711,175484,173053,6.2,9.2,701,119
+mushroom_utility_SPMF,345000,9383,12651,12527,12451,12451,1.0,1.6,1.6,288097,284592,55501,193,105,100,100,56.3,173629,172640,171037,5.8,8.2,745,131

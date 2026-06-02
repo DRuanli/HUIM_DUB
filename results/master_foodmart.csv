@@ -1,0 +1,4 @@
+dataset,minutil,HUIs,efim_nodes,dub1_nodes,dub2_nodes,clique_nodes,dub1_cut%,dub2_cut%,clique_cut%,efim_projElems,dub2_projElems,clique_projElems,efim_ms,dub1_ms,dub2_ms,clique_ms,engineBstarOverSu%,meanLooseSu,meanLooseDub1,meanLooseDub2,gapClosedDub1%,gapClosedDub2%,eucp_drops,dub2_only_vs_eucp
+foodmart,20000,12,1336,789,13,13,40.9,99.0,99.0,37400,37400,0,429,210,167,314,10.5,24441,17725,5506,27.7,76.9,1072585,1323
+foodmart,10000,428,1576,1520,438,438,3.6,72.2,72.2,40442,40433,467,402,548,295,366,11.6,22742,16483,5474,27.8,74.2,1210663,1126
+foodmart,6000,6309,13503,13233,12689,12689,2.0,6.0,6.0,59201,59138,23760,276,277,247,229,57.8,4693,3954,2669,8.7,21.3,1208554,599

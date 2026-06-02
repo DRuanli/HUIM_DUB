@@ -1,0 +1,2 @@
+dataset,minutil,HUIs,efim_nodes,dub1_nodes,dub2_nodes,clique_nodes,dub1_cut%,dub2_cut%,clique_cut%,efim_projElems,dub2_projElems,clique_projElems,efim_ms,dub1_ms,dub2_ms,clique_ms,engineBstarOverSu%,meanLooseSu,meanLooseDub1,meanLooseDub2,gapClosedDub1%,gapClosedDub2%,eucp_drops,dub2_only_vs_eucp
+BMS_utility_spmf,2169148,7,441,166,9,9,62.4,98.0,98.0,404199,337157,137895,882,408,320,387,15.3,1585259,1436998,927440,9.0,35.0,10997,194
